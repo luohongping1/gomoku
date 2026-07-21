@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>五子棋</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>五子棋</h1>
+    <!-- 状态栏：显示当前回合或胜负信息 -->
+    <div class="status-bar">
+      <span id="turn-indicator" class="turn-indicator"></span>
+      <span id="win-message" class="win-message"></span>
+    </div>
+    <!-- 棋盘容器 -->
+    <div id="board" class="board"></div>
+    <!-- 重置按钮 -->
+    <button id="reset-btn" class="reset-btn">重新开始</button>
+  </div>
+  <!-- ES模块入口 -->
+  <script type="module" src="main.js"></script>
+</body>
+</html>
